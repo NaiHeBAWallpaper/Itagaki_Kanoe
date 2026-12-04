@@ -1,3 +1,5 @@
+![Itagaki Kanoe wallpaper preview](assets/loading.jpg)
+
 # Itagaki Kanoe
 
 A Blue Archive web wallpaper for Wallpaper Engine.
